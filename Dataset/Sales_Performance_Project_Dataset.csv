@@ -1,0 +1,201 @@
+﻿Order_ID,Order_Date,Order_Time,Customer_ID,Customer_Name,Age,Gender,Region,Category,Product_Name,Quantity,Sales,Profit,Discount,Returned,Sales_Rep
+ORD0001,2025-01-13,23:57:00,CUST658,Customer_12,57,Female,East,Office Supplies,Pen,5,1299.97,110.35,0.02,Yes,Amit
+ORD0002,2025-09-16,17:26:00,CUST325,Customer_58,57,Female,East,Furniture,Table,10,230.03,22.94,0.13,Yes,Priya
+ORD0003,2025-03-21,03:22:00,CUST967,Customer_45,58,Female,East,Technology,Printer,4,4790.34,642.62,0.02,No,Amit
+ORD0004,2025-10-10,18:12:00,CUST821,Customer_9,22,Male,North,Technology,Laptop,5,4164.08,852.1,0.17,Yes,Rahul
+ORD0005,2025-05-23,06:42:00,CUST373,Customer_10,58,Male,West,Furniture,Desk,8,3214.85,453.96,0.07,Yes,Priya
+ORD0006,2025-11-24,01:14:00,CUST941,Customer_5,40,Female,North,Technology,Printer,9,1176.11,154.15,0.15,Yes,Rahul
+ORD0007,2025-04-19,08:08:00,CUST352,Customer_72,54,Female,South,Office Supplies,Binder,8,2038.6,568.03,0.09,No,Sneha
+ORD0008,2025-09-18,20:10:00,CUST911,Customer_55,58,Male,South,Furniture,Table,8,545.46,33.7,0.02,No,Priya
+ORD0009,2025-10-11,08:49:00,CUST756,Customer_44,27,Female,South,Office Supplies,Binder,1,3433.39,269.99,0.18,Yes,Priya
+ORD0010,2025-09-14,20:32:00,CUST723,Customer_26,29,Female,West,Furniture,Sofa,3,2587.64,198.22,0.13,Yes,Sneha
+ORD0011,2025-02-27,01:15:00,CUST999,Customer_73,25,Male,South,Technology,Laptop,6,4405.74,1136.31,0.06,Yes,Rahul
+ORD0012,2025-10-09,06:59:00,CUST652,Customer_26,39,Female,North,Furniture,Desk,3,1398.78,375.02,0.08,No,Priya
+ORD0013,2025-04-26,07:00:00,CUST172,Customer_8,34,Male,East,Furniture,Table,2,1756.62,346.19,0.05,No,Amit
+ORD0014,2025-05-23,18:36:00,CUST584,Customer_32,50,Female,West,Office Supplies,Paper,8,1149.76,95.52,0.19,Yes,Amit
+ORD0015,2025-07-01,20:41:00,CUST200,Customer_8,45,Female,East,Office Supplies,Stapler,7,2114.4,562.34,0.01,Yes,Rahul
+ORD0016,2025-03-13,02:28:00,CUST927,Customer_71,26,Male,East,Furniture,Desk,7,999.09,165.51,0.17,Yes,Rahul
+ORD0017,2025-09-06,12:00:00,CUST499,Customer_34,49,Female,South,Furniture,Desk,8,1147.36,172.4,0.01,No,Rahul
+ORD0018,2025-04-22,01:03:00,CUST698,Customer_62,52,Male,East,Furniture,Sofa,1,2937.98,545.14,0.15,Yes,Rahul
+ORD0019,2025-12-12,18:38:00,CUST140,Customer_80,25,Female,North,Furniture,Chair,4,2078.5,593.2,0.11,No,Rahul
+ORD0020,2025-05-03,10:59:00,CUST869,Customer_10,20,Female,East,Office Supplies,Binder,5,2039.35,444.42,0.06,Yes,Rahul
+ORD0021,2025-03-09,05:28:00,CUST953,Customer_70,39,Male,North,Office Supplies,Binder,6,4416.23,1191.58,0.07,Yes,Rahul
+ORD0022,2025-02-24,10:13:00,CUST803,Customer_34,52,Female,North,Technology,Laptop,9,861.69,103.78,0.04,Yes,Amit
+ORD0023,2025-05-22,08:10:00,CUST859,Customer_57,55,Female,East,Office Supplies,Stapler,1,117.37,28.5,0.13,Yes,Amit
+ORD0024,2025-10-07,04:02:00,CUST415,Customer_47,22,Female,West,Office Supplies,Paper,1,4189.52,819.58,0.03,Yes,Amit
+ORD0025,2025-11-14,05:56:00,CUST522,Customer_4,31,Female,South,Technology,Monitor,3,4636.24,506.2,0.03,Yes,Sneha
+ORD0026,2025-07-15,14:22:00,CUST412,Customer_30,34,Male,West,Furniture,Chair,1,4307.11,454.87,0.16,No,Sneha
+ORD0027,2025-05-23,17:21:00,CUST128,Customer_15,36,Male,North,Technology,Laptop,6,3243.26,486.23,0.2,Yes,Amit
+ORD0028,2025-06-26,18:12:00,CUST360,Customer_6,47,Male,West,Office Supplies,Stapler,6,2238.33,662.68,0.02,No,Priya
+ORD0029,2025-11-16,16:19:00,CUST782,Customer_53,40,Female,North,Furniture,Sofa,6,3350.6,271.92,0.18,Yes,Rahul
+ORD0030,2025-12-13,00:19:00,CUST393,Customer_27,47,Female,South,Technology,Monitor,3,3116.02,390.24,0.11,No,Priya
+ORD0031,2025-09-19,21:05:00,CUST390,Customer_66,60,Female,East,Office Supplies,Paper,8,3989.3,1156.73,0.15,Yes,Sneha
+ORD0032,2025-03-17,02:29:00,CUST524,Customer_74,32,Female,South,Furniture,Table,1,326.45,96.62,0.12,No,Rahul
+ORD0033,2025-02-24,14:03:00,CUST670,Customer_32,27,Female,West,Furniture,Chair,7,1172.32,294.28,0.14,No,Sneha
+ORD0034,2025-10-08,08:48:00,CUST353,Customer_36,53,Female,West,Technology,Monitor,8,4496.32,1060.74,0.09,No,Priya
+ORD0035,2025-05-01,04:14:00,CUST492,Customer_20,33,Male,South,Furniture,Sofa,5,1745.65,477.01,0.02,No,Sneha
+ORD0036,2025-08-01,18:44:00,CUST120,Customer_74,44,Female,East,Office Supplies,Stapler,1,1113.49,172.63,0.18,No,Sneha
+ORD0037,2025-10-03,08:27:00,CUST597,Customer_4,44,Female,South,Technology,Monitor,9,4019.35,1103.12,0.1,Yes,Priya
+ORD0038,2025-07-21,04:55:00,CUST572,Customer_24,23,Female,South,Furniture,Chair,10,2865.52,162.69,0.13,No,Rahul
+ORD0039,2025-06-22,02:30:00,CUST119,Customer_70,23,Female,West,Technology,Printer,7,1463.46,421.19,0.08,Yes,Amit
+ORD0040,2025-04-13,03:36:00,CUST323,Customer_60,36,Female,West,Furniture,Table,1,3144.54,344.76,0.09,Yes,Rahul
+ORD0041,2025-10-24,12:25:00,CUST832,Customer_26,24,Male,East,Technology,Laptop,1,4651.55,902.16,0.18,No,Amit
+ORD0042,2025-06-27,10:00:00,CUST969,Customer_54,51,Male,South,Office Supplies,Pen,9,2199.05,313.68,0.1,No,Priya
+ORD0043,2025-08-11,17:49:00,CUST595,Customer_60,47,Female,North,Office Supplies,Paper,3,3695.6,1076.78,0.05,Yes,Amit
+ORD0044,2025-05-05,15:54:00,CUST432,Customer_24,51,Male,North,Technology,Monitor,8,2892.26,627.76,0.07,No,Sneha
+ORD0045,2025-10-12,13:31:00,CUST668,Customer_31,50,Female,South,Technology,Printer,1,2631.47,257.26,0.05,Yes,Amit
+ORD0046,2025-07-27,16:22:00,CUST535,Customer_71,41,Female,South,Technology,Phone,4,1600.41,312.7,0.09,No,Sneha
+ORD0047,2025-03-03,22:11:00,CUST296,Customer_28,50,Female,North,Technology,Phone,4,1646.18,388.04,0.19,Yes,Rahul
+ORD0048,2025-07-04,01:03:00,CUST666,Customer_38,28,Female,East,Technology,Phone,3,1581.11,358.92,0.03,Yes,Sneha
+ORD0049,2025-08-14,15:07:00,CUST941,Customer_9,45,Female,East,Technology,Monitor,6,1003.38,63.06,0.19,Yes,Rahul
+ORD0050,2025-02-13,19:14:00,CUST894,Customer_67,44,Female,South,Furniture,Sofa,4,680.41,164.05,0.12,No,Priya
+ORD0051,2025-11-09,21:05:00,CUST260,Customer_31,31,Male,West,Technology,Laptop,2,4743.19,483.55,0.04,Yes,Priya
+ORD0052,2025-05-30,14:04:00,CUST803,Customer_30,36,Male,South,Technology,Monitor,1,1234.23,279.85,0.14,Yes,Rahul
+ORD0053,2025-05-17,23:52:00,CUST682,Customer_37,48,Male,South,Office Supplies,Paper,3,449.91,41.16,0.06,No,Priya
+ORD0054,2025-08-13,19:16:00,CUST126,Customer_12,34,Male,North,Technology,Monitor,2,3030.38,825.34,0.15,Yes,Rahul
+ORD0055,2025-05-23,02:30:00,CUST456,Customer_53,41,Female,East,Technology,Monitor,3,4985.03,792.48,0.16,Yes,Sneha
+ORD0056,2025-05-28,10:16:00,CUST431,Customer_15,45,Male,South,Technology,Monitor,7,4086.47,766.31,0.09,No,Amit
+ORD0057,2025-11-15,17:08:00,CUST394,Customer_57,51,Male,East,Furniture,Sofa,8,3164.5,759.47,0.04,Yes,Rahul
+ORD0058,2025-10-10,14:07:00,CUST763,Customer_20,51,Female,North,Technology,Laptop,7,556.73,165.94,0.18,No,Priya
+ORD0059,2025-08-22,23:56:00,CUST239,Customer_9,37,Female,North,Technology,Phone,9,808.75,78.98,0.12,No,Amit
+ORD0060,2025-10-28,17:30:00,CUST453,Customer_43,55,Female,South,Technology,Printer,10,4994.62,861.12,0.03,No,Rahul
+ORD0061,2025-10-20,23:30:00,CUST822,Customer_49,44,Male,South,Office Supplies,Paper,7,1244.46,303.51,0.01,Yes,Rahul
+ORD0062,2025-02-21,04:26:00,CUST991,Customer_20,24,Female,North,Office Supplies,Binder,8,588.59,163.4,0,No,Priya
+ORD0063,2025-06-18,15:55:00,CUST654,Customer_5,59,Male,West,Office Supplies,Pen,9,1962.05,253.43,0.14,No,Rahul
+ORD0064,2025-08-11,05:44:00,CUST406,Customer_4,22,Female,East,Office Supplies,Pen,2,3825.81,864.53,0.02,No,Sneha
+ORD0065,2025-03-16,05:11:00,CUST180,Customer_79,44,Male,South,Technology,Monitor,4,2702.71,517.52,0.16,Yes,Rahul
+ORD0066,2025-08-24,09:43:00,CUST659,Customer_21,24,Female,North,Technology,Printer,5,3367.52,925.15,0.09,No,Priya
+ORD0067,2025-08-22,07:24:00,CUST685,Customer_46,56,Female,North,Office Supplies,Binder,5,1076.16,157.31,0.1,Yes,Priya
+ORD0068,2025-10-17,09:49:00,CUST918,Customer_30,58,Female,West,Technology,Laptop,1,4562.02,1077.97,0.17,Yes,Sneha
+ORD0069,2025-11-18,14:02:00,CUST693,Customer_47,28,Male,North,Office Supplies,Paper,2,4526.68,957.78,0.06,No,Priya
+ORD0070,2025-03-09,08:53:00,CUST268,Customer_33,50,Female,North,Furniture,Table,9,4394.66,621.69,0.1,Yes,Priya
+ORD0071,2025-04-26,12:00:00,CUST370,Customer_69,27,Female,North,Furniture,Table,7,4839.62,1215.46,0.07,No,Priya
+ORD0072,2025-02-25,10:58:00,CUST724,Customer_29,24,Female,North,Office Supplies,Binder,4,2410.24,493.83,0.19,No,Amit
+ORD0073,2025-01-20,17:08:00,CUST497,Customer_59,43,Female,West,Furniture,Chair,5,4980.04,393.57,0.05,No,Amit
+ORD0074,2025-05-24,07:54:00,CUST471,Customer_13,43,Female,East,Technology,Monitor,1,3482.38,363.27,0.09,No,Sneha
+ORD0075,2025-08-21,00:03:00,CUST905,Customer_43,35,Male,West,Furniture,Chair,2,3347.57,704.42,0.12,Yes,Rahul
+ORD0076,2025-04-30,08:54:00,CUST248,Customer_17,54,Female,West,Office Supplies,Paper,6,3894.41,962.55,0.12,Yes,Amit
+ORD0077,2025-07-03,04:47:00,CUST531,Customer_68,27,Male,South,Furniture,Chair,4,2985.38,161.05,0.05,No,Sneha
+ORD0078,2025-08-20,21:33:00,CUST408,Customer_59,21,Male,South,Office Supplies,Pen,9,1185.59,241.6,0.15,No,Priya
+ORD0079,2025-09-09,02:08:00,CUST381,Customer_80,60,Female,South,Office Supplies,Pen,8,460.1,32.3,0.12,No,Priya
+ORD0080,2025-02-20,23:55:00,CUST320,Customer_56,48,Male,South,Office Supplies,Stapler,2,4278.68,910.2,0.15,No,Priya
+ORD0081,2025-02-18,04:43:00,CUST585,Customer_9,25,Male,East,Technology,Monitor,6,2191.14,473.89,0.07,No,Amit
+ORD0082,2025-03-08,21:07:00,CUST520,Customer_46,47,Male,North,Office Supplies,Binder,9,393.91,113.9,0.11,No,Sneha
+ORD0083,2025-03-21,11:07:00,CUST880,Customer_36,56,Male,South,Furniture,Table,8,1198.8,92.37,0.17,Yes,Sneha
+ORD0084,2025-05-20,04:36:00,CUST773,Customer_52,24,Male,East,Furniture,Table,5,4615.53,635.82,0.04,Yes,Rahul
+ORD0085,2025-08-21,18:38:00,CUST186,Customer_7,29,Male,East,Technology,Monitor,6,871.31,111.45,0.06,Yes,Sneha
+ORD0086,2025-09-06,03:22:00,CUST540,Customer_15,38,Female,North,Technology,Monitor,10,2266.02,268.05,0.15,Yes,Rahul
+ORD0087,2025-01-04,08:18:00,CUST435,Customer_16,20,Female,South,Technology,Laptop,4,1576.95,162.12,0.03,Yes,Rahul
+ORD0088,2025-09-14,23:02:00,CUST546,Customer_3,49,Male,North,Technology,Phone,9,4183.44,1052.34,0.01,No,Priya
+ORD0089,2025-05-29,19:29:00,CUST951,Customer_47,25,Female,East,Office Supplies,Stapler,2,2084.66,607.78,0.03,Yes,Priya
+ORD0090,2025-09-26,10:49:00,CUST272,Customer_10,52,Male,West,Office Supplies,Stapler,2,2039.26,260.15,0.07,No,Sneha
+ORD0091,2025-05-01,20:04:00,CUST281,Customer_64,49,Female,North,Office Supplies,Paper,2,817.58,81.2,0.12,No,Rahul
+ORD0092,2025-08-29,11:32:00,CUST175,Customer_40,49,Female,East,Technology,Laptop,8,3193.79,795.52,0.12,Yes,Sneha
+ORD0093,2025-11-27,17:50:00,CUST856,Customer_6,48,Male,North,Technology,Laptop,2,3113.54,550.37,0.09,No,Rahul
+ORD0094,2025-02-22,01:15:00,CUST824,Customer_57,48,Male,North,Furniture,Desk,6,4913.69,349.28,0.13,No,Sneha
+ORD0095,2025-06-23,10:06:00,CUST671,Customer_50,38,Female,West,Technology,Monitor,10,356.59,74.07,0.07,No,Amit
+ORD0096,2025-06-29,19:45:00,CUST186,Customer_40,55,Female,North,Office Supplies,Paper,5,4841.71,1087.54,0.08,Yes,Amit
+ORD0097,2025-09-18,10:49:00,CUST597,Customer_25,34,Male,West,Office Supplies,Stapler,6,189.33,24.09,0.19,Yes,Sneha
+ORD0098,2025-12-05,04:10:00,CUST285,Customer_80,30,Female,East,Furniture,Chair,6,4394.32,898.67,0.12,No,Sneha
+ORD0099,2025-08-16,17:15:00,CUST416,Customer_61,32,Female,South,Office Supplies,Paper,10,1496.15,354.79,0.09,No,Sneha
+ORD0100,2025-03-24,20:30:00,CUST995,Customer_48,55,Male,East,Technology,Monitor,4,4026.17,340.61,0.05,No,Amit
+ORD0101,2025-08-19,07:52:00,CUST561,Customer_45,21,Female,East,Furniture,Sofa,9,822.01,131,0.19,No,Sneha
+ORD0102,2025-02-11,22:41:00,CUST443,Customer_19,28,Male,North,Furniture,Desk,6,1200.24,155.64,0.02,No,Rahul
+ORD0103,2025-08-18,04:35:00,CUST844,Customer_78,53,Female,East,Office Supplies,Stapler,10,125.73,8.78,0.05,No,Rahul
+ORD0104,2025-01-25,03:53:00,CUST611,Customer_77,54,Male,West,Technology,Laptop,4,2157.15,536,0.09,Yes,Sneha
+ORD0105,2025-11-11,02:33:00,CUST469,Customer_9,53,Male,South,Technology,Laptop,6,1278.76,197.11,0.13,No,Amit
+ORD0106,2025-07-11,07:46:00,CUST772,Customer_14,57,Female,West,Office Supplies,Stapler,5,3761.85,523.93,0.01,Yes,Sneha
+ORD0107,2025-11-26,15:40:00,CUST286,Customer_18,24,Female,East,Office Supplies,Binder,3,4168.88,922.03,0.2,No,Rahul
+ORD0108,2025-01-22,17:30:00,CUST359,Customer_5,32,Female,North,Furniture,Table,6,4673.52,835.84,0.2,Yes,Sneha
+ORD0109,2025-07-08,12:21:00,CUST291,Customer_64,51,Female,North,Technology,Laptop,7,4458.48,1051.43,0.18,Yes,Priya
+ORD0110,2025-11-05,21:18:00,CUST413,Customer_58,58,Female,West,Furniture,Desk,3,2772.82,361.31,0.02,No,Sneha
+ORD0111,2025-06-30,01:04:00,CUST787,Customer_52,43,Male,East,Technology,Laptop,10,4990.94,592.12,0.2,Yes,Priya
+ORD0112,2025-02-04,18:02:00,CUST719,Customer_20,48,Female,North,Furniture,Table,4,3914.73,554.26,0.08,No,Amit
+ORD0113,2025-09-29,03:01:00,CUST853,Customer_24,51,Female,East,Office Supplies,Paper,6,2050.37,435.48,0.05,No,Sneha
+ORD0114,2025-04-20,03:08:00,CUST973,Customer_10,48,Male,South,Office Supplies,Stapler,10,1499.33,418.49,0.1,Yes,Sneha
+ORD0115,2025-12-30,05:45:00,CUST826,Customer_23,43,Male,East,Office Supplies,Binder,2,2794.99,342.64,0.06,Yes,Rahul
+ORD0116,2025-01-14,17:08:00,CUST726,Customer_12,24,Female,South,Furniture,Desk,6,2814.71,400.33,0.16,No,Priya
+ORD0117,2025-03-06,11:08:00,CUST999,Customer_71,60,Male,West,Technology,Laptop,6,3247.46,527.69,0.14,No,Amit
+ORD0118,2025-06-05,16:57:00,CUST390,Customer_11,36,Male,North,Furniture,Table,3,893.64,253.51,0.05,Yes,Sneha
+ORD0119,2025-09-15,19:46:00,CUST719,Customer_44,56,Male,East,Office Supplies,Pen,3,2999.86,585.46,0.03,Yes,Amit
+ORD0120,2025-11-30,15:56:00,CUST742,Customer_70,38,Female,South,Office Supplies,Binder,4,3858.1,594.71,0.13,Yes,Priya
+ORD0121,2025-02-07,10:38:00,CUST247,Customer_41,40,Female,South,Technology,Monitor,1,874.59,134.6,0.09,Yes,Sneha
+ORD0122,2025-06-13,03:03:00,CUST397,Customer_50,59,Female,West,Office Supplies,Pen,4,2385.72,278.81,0.05,Yes,Sneha
+ORD0123,2025-04-08,09:31:00,CUST123,Customer_12,45,Female,West,Office Supplies,Binder,3,2541.5,454.12,0.1,Yes,Sneha
+ORD0124,2025-05-25,09:34:00,CUST108,Customer_14,47,Male,North,Furniture,Chair,8,3027.84,789.4,0.13,No,Priya
+ORD0125,2025-07-25,02:24:00,CUST616,Customer_58,55,Female,East,Technology,Laptop,1,2894.38,285.57,0.11,Yes,Amit
+ORD0126,2025-06-23,16:25:00,CUST612,Customer_6,22,Male,West,Technology,Printer,9,4700.85,1122.29,0.04,No,Priya
+ORD0127,2025-03-18,10:10:00,CUST502,Customer_79,39,Female,South,Office Supplies,Stapler,10,4476.35,380.24,0.19,No,Priya
+ORD0128,2025-06-19,23:55:00,CUST804,Customer_4,58,Female,North,Furniture,Sofa,2,4901.5,960.33,0.16,Yes,Amit
+ORD0129,2025-03-29,04:52:00,CUST797,Customer_32,22,Male,West,Office Supplies,Stapler,9,3182.22,652.14,0.17,Yes,Priya
+ORD0130,2025-03-19,15:55:00,CUST968,Customer_8,28,Male,North,Technology,Monitor,7,3483.45,531.55,0.15,No,Priya
+ORD0131,2025-08-24,23:43:00,CUST758,Customer_34,59,Female,West,Technology,Phone,9,1777.4,246.3,0.15,Yes,Sneha
+ORD0132,2025-04-26,15:20:00,CUST591,Customer_45,55,Female,North,Office Supplies,Binder,5,3878.75,877.47,0.14,Yes,Priya
+ORD0133,2025-03-16,14:41:00,CUST362,Customer_62,33,Male,North,Technology,Printer,5,306.13,88.42,0.02,No,Rahul
+ORD0134,2025-05-05,01:06:00,CUST523,Customer_43,50,Male,West,Furniture,Table,1,3382.19,618.13,0.13,Yes,Rahul
+ORD0135,2025-09-02,01:58:00,CUST887,Customer_12,56,Male,East,Technology,Monitor,4,3803.96,463.37,0.06,Yes,Priya
+ORD0136,2025-07-23,09:56:00,CUST138,Customer_2,39,Male,North,Furniture,Chair,8,1012.93,240.32,0.17,No,Priya
+ORD0137,2025-03-10,05:46:00,CUST569,Customer_33,31,Male,North,Office Supplies,Stapler,9,2393.3,235.03,0.02,No,Rahul
+ORD0138,2025-08-07,04:30:00,CUST431,Customer_32,20,Female,South,Furniture,Desk,9,1706.84,256.38,0.02,Yes,Priya
+ORD0139,2025-06-04,22:15:00,CUST163,Customer_16,49,Female,West,Technology,Printer,10,3642.12,192.52,0.13,No,Sneha
+ORD0140,2025-11-24,15:09:00,CUST565,Customer_78,43,Female,South,Office Supplies,Pen,5,1900.97,200.01,0.19,Yes,Rahul
+ORD0141,2025-09-27,03:03:00,CUST948,Customer_71,52,Male,West,Office Supplies,Pen,8,2688.05,377.53,0.18,Yes,Sneha
+ORD0142,2025-03-01,14:51:00,CUST156,Customer_59,28,Female,South,Office Supplies,Stapler,4,3612.9,622.17,0.18,Yes,Priya
+ORD0143,2025-01-12,02:02:00,CUST533,Customer_45,24,Male,East,Office Supplies,Binder,7,1346.84,68.36,0.04,No,Amit
+ORD0144,2025-04-03,13:23:00,CUST491,Customer_58,44,Female,East,Technology,Monitor,3,3852.56,1134.9,0.13,Yes,Sneha
+ORD0145,2025-10-03,00:48:00,CUST123,Customer_39,49,Female,South,Furniture,Table,7,2691.33,624.29,0.04,Yes,Rahul
+ORD0146,2025-03-21,01:51:00,CUST776,Customer_54,59,Male,West,Technology,Printer,5,1023.55,275.13,0.15,Yes,Amit
+ORD0147,2025-08-17,01:25:00,CUST549,Customer_30,54,Male,East,Furniture,Chair,10,3392.92,909.48,0.05,Yes,Sneha
+ORD0148,2025-10-23,04:42:00,CUST633,Customer_29,46,Female,North,Furniture,Sofa,10,3885.44,989.22,0.05,Yes,Rahul
+ORD0149,2025-10-12,12:50:00,CUST637,Customer_41,46,Female,West,Office Supplies,Stapler,8,329.73,44.88,0.13,No,Priya
+ORD0150,2025-05-04,01:35:00,CUST522,Customer_54,55,Male,South,Furniture,Desk,4,1573.61,357.04,0.16,Yes,Sneha
+ORD0151,2025-11-28,23:53:00,CUST295,Customer_7,37,Female,East,Furniture,Sofa,2,4618.91,1209.15,0.02,Yes,Rahul
+ORD0152,2025-09-03,00:13:00,CUST294,Customer_16,50,Male,West,Office Supplies,Paper,4,4360.42,580.99,0.19,No,Rahul
+ORD0153,2025-05-25,11:32:00,CUST609,Customer_60,26,Female,North,Office Supplies,Binder,7,2384.63,505.97,0.06,Yes,Sneha
+ORD0154,2025-01-24,17:59:00,CUST698,Customer_75,46,Female,West,Technology,Monitor,10,4334.02,1019.85,0,Yes,Sneha
+ORD0155,2025-10-19,08:48:00,CUST941,Customer_63,51,Female,West,Furniture,Desk,4,2546.58,544.08,0.14,No,Rahul
+ORD0156,2025-04-05,02:52:00,CUST784,Customer_7,20,Female,West,Furniture,Desk,9,4952.59,1432.83,0.1,Yes,Amit
+ORD0157,2025-01-05,21:59:00,CUST731,Customer_62,51,Male,East,Office Supplies,Paper,4,2578.09,369.44,0.12,No,Amit
+ORD0158,2025-10-02,05:06:00,CUST198,Customer_68,29,Male,West,Furniture,Sofa,5,184,46.61,0.13,No,Sneha
+ORD0159,2025-02-10,22:14:00,CUST407,Customer_11,22,Male,South,Technology,Monitor,6,4800.56,790.89,0.05,No,Priya
+ORD0160,2025-01-29,20:50:00,CUST439,Customer_73,26,Male,West,Office Supplies,Stapler,1,3543.94,250.46,0.17,Yes,Priya
+ORD0161,2025-02-08,10:01:00,CUST312,Customer_76,29,Female,East,Technology,Laptop,5,4506.63,860.21,0.01,No,Rahul
+ORD0162,2025-10-18,23:08:00,CUST909,Customer_11,52,Female,East,Office Supplies,Paper,7,3417.47,632.71,0.08,Yes,Priya
+ORD0163,2025-06-24,10:01:00,CUST749,Customer_35,48,Female,West,Furniture,Chair,10,3868.13,1116.79,0.08,No,Priya
+ORD0164,2025-12-15,07:45:00,CUST175,Customer_11,37,Male,South,Technology,Phone,10,3337.29,238.36,0.12,Yes,Priya
+ORD0165,2025-02-24,08:06:00,CUST235,Customer_12,31,Female,South,Technology,Printer,2,125.46,15.94,0.07,No,Amit
+ORD0166,2025-07-01,12:00:00,CUST398,Customer_53,44,Male,West,Furniture,Chair,9,556.01,110.93,0.06,Yes,Priya
+ORD0167,2025-05-18,08:26:00,CUST406,Customer_62,24,Female,North,Furniture,Table,5,1415.19,122.39,0.03,Yes,Priya
+ORD0168,2025-08-23,19:24:00,CUST923,Customer_43,48,Female,South,Office Supplies,Paper,2,763.9,39.49,0.08,Yes,Sneha
+ORD0169,2025-09-03,23:44:00,CUST748,Customer_63,56,Male,North,Technology,Phone,6,970.42,145.14,0.06,No,Sneha
+ORD0170,2025-02-28,17:01:00,CUST844,Customer_60,33,Female,North,Technology,Printer,10,1079.02,322.97,0.04,Yes,Priya
+ORD0171,2025-03-13,12:04:00,CUST559,Customer_77,50,Female,South,Office Supplies,Stapler,5,1285.9,276.04,0.14,Yes,Sneha
+ORD0172,2025-02-25,01:36:00,CUST760,Customer_52,41,Female,East,Office Supplies,Pen,4,3322.25,460.97,0.13,Yes,Amit
+ORD0173,2025-09-19,11:25:00,CUST574,Customer_76,52,Male,North,Technology,Phone,9,2834.17,628.95,0.04,Yes,Priya
+ORD0174,2025-08-01,09:21:00,CUST566,Customer_27,53,Female,North,Furniture,Sofa,2,668.74,190.7,0.03,No,Amit
+ORD0175,2025-06-13,10:41:00,CUST211,Customer_22,35,Male,West,Technology,Monitor,2,1571.29,396.82,0.02,No,Priya
+ORD0176,2025-07-27,23:39:00,CUST302,Customer_58,57,Female,South,Technology,Phone,3,1013.3,217.18,0.08,Yes,Rahul
+ORD0177,2025-12-27,11:20:00,CUST301,Customer_59,27,Female,South,Furniture,Sofa,2,2929,731.89,0.11,No,Priya
+ORD0178,2025-10-28,21:45:00,CUST919,Customer_39,59,Male,West,Office Supplies,Stapler,2,1804.83,471.75,0.12,No,Amit
+ORD0179,2025-03-01,19:08:00,CUST688,Customer_50,47,Male,South,Furniture,Sofa,3,1929.2,164.64,0.08,Yes,Rahul
+ORD0180,2025-03-13,11:00:00,CUST596,Customer_18,32,Female,South,Technology,Printer,3,1641.44,267.14,0.01,No,Priya
+ORD0181,2025-09-08,09:02:00,CUST381,Customer_29,54,Female,West,Technology,Monitor,3,505.09,29.15,0.15,No,Priya
+ORD0182,2025-10-21,17:52:00,CUST874,Customer_6,48,Male,South,Office Supplies,Pen,2,1412.66,262.44,0.2,Yes,Rahul
+ORD0183,2025-08-19,03:49:00,CUST931,Customer_31,33,Female,South,Technology,Laptop,5,1808.03,459.57,0.09,Yes,Rahul
+ORD0184,2025-01-31,10:45:00,CUST399,Customer_38,56,Female,East,Furniture,Table,10,1819,218.77,0.11,Yes,Priya
+ORD0185,2025-12-02,10:53:00,CUST353,Customer_51,51,Male,North,Furniture,Sofa,3,3536.99,294.18,0.03,No,Priya
+ORD0186,2025-11-21,11:29:00,CUST599,Customer_42,57,Male,East,Technology,Laptop,2,2073.97,492.47,0.14,No,Sneha
+ORD0187,2025-04-22,09:21:00,CUST660,Customer_74,28,Female,North,Furniture,Desk,7,4141.75,719.33,0.06,Yes,Amit
+ORD0188,2025-01-09,13:12:00,CUST805,Customer_17,39,Male,North,Furniture,Desk,2,4654.22,416.53,0.09,Yes,Sneha
+ORD0189,2025-07-10,07:27:00,CUST771,Customer_12,26,Male,West,Technology,Laptop,3,353.76,73.02,0.15,No,Amit
+ORD0190,2025-09-23,13:44:00,CUST235,Customer_62,24,Male,South,Furniture,Table,8,145.51,32.58,0.16,Yes,Amit
+ORD0191,2025-07-08,04:41:00,CUST793,Customer_19,24,Male,West,Furniture,Sofa,5,771.93,187.86,0.15,No,Sneha
+ORD0192,2025-11-18,06:05:00,CUST202,Customer_18,27,Female,North,Office Supplies,Paper,3,4607.48,940.01,0.09,No,Sneha
+ORD0193,2025-05-22,09:49:00,CUST807,Customer_4,39,Male,West,Furniture,Table,2,1316.02,263.53,0.14,No,Sneha
+ORD0194,2025-05-03,02:33:00,CUST112,Customer_47,40,Male,South,Office Supplies,Pen,8,1990.84,219.53,0.13,No,Sneha
+ORD0195,2025-08-30,01:59:00,CUST161,Customer_51,52,Female,South,Office Supplies,Paper,2,181.78,12.16,0.05,No,Priya
+ORD0196,2025-05-23,04:34:00,CUST434,Customer_51,57,Male,North,Furniture,Table,2,1618.54,287.82,0.04,No,Rahul
+ORD0197,2025-02-14,21:47:00,CUST773,Customer_23,27,Male,West,Furniture,Table,7,668.33,135.72,0.01,Yes,Rahul
+ORD0198,2025-09-25,04:47:00,CUST899,Customer_35,27,Male,North,Technology,Printer,9,3936.64,906.18,0.03,No,Sneha
+ORD0199,2025-05-15,01:31:00,CUST979,Customer_73,30,Female,West,Office Supplies,Pen,10,3174.91,552.55,0.1,No,Amit
+ORD0200,2025-04-27,01:30:00,CUST472,Customer_50,29,Male,East,Office Supplies,Pen,9,112.59,29.8,0,No,Rahul
